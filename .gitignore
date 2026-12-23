@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.env
+backend/.env
+frontend/.env
+.DS_Store
+Thumbs.db

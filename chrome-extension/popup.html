@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body { font-family: Inter, system-ui, sans-serif; width: 320px; margin: 0; padding: 14px; background: #0f172a; color: #f8fafc; }
+      h1 { font-size: 16px; margin: 0 0 4px; display: flex; align-items: center; gap: 6px; }
+      p { font-size: 11px; color: #94a3b8; margin: 0 0 12px; }
+      label { display: block; font-size: 11px; color: #cbd5e1; margin-bottom: 4px; font-weight: 600; }
+      input { width: 100%; box-sizing: border-box; padding: 8px 10px; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #f8fafc; font-size: 12px; margin-bottom: 10px; }
+      button { width: 100%; padding: 9px 12px; border: none; border-radius: 9px; font-size: 12px; font-weight: 700; cursor: pointer; margin-bottom: 8px; }
+      .primary { background: #4f46e5; color: #fff; }
+      .primary:hover { background: #4338ca; }
+      .success { background: #059669; color: #fff; }
+      .success:hover { background: #047857; }
+      .secondary { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; }
+      #status { font-size: 11px; padding: 8px; border-radius: 8px; background: #1e293b; color: #38bdf8; min-height: 18px; }
+    </style>
+  </head>
+  <body>
+    <h1>CareerPilot Copilot v5</h1>
+    <p>1-Click ATS Form Autofill + Automatic Submission Tracking</p>
+
+    <label>CareerPilot API URL</label>
+    <input id="apiUrl" value="http://127.0.0.1:8000" />
+
+    <label>Workspace Token (copy from CareerPilot → Toolkit → Extension)</label>
+    <input id="token" type="password" placeholder="Optional for default workspace" />
+
+    <button id="saveBtn" class="secondary">Save Connection</button>
+    <button id="autofillBtn" class="primary">1-Click Autofill This Application Form</button>
+    <button id="trackBtn" class="success">Mark This Job as Applied in Tracker</button>
+
+    <div id="status">Ready. Open any Greenhouse, Lever, Workday, or company job form.</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

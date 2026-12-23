@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "CareerPilot Copilot — 1-Click Autofill & Auto-Tracker",
+  "version": "5.0.0",
+  "description": "Autofill job applications on Greenhouse, Lever, Workday, Ashby, Workable & SmartRecruiters and auto-track submissions in CareerPilot.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*",
+    "https://*.greenhouse.io/*",
+    "https://*.lever.co/*",
+    "https://*.workable.com/*",
+    "https://*.ashbyhq.com/*",
+    "https://*.smartrecruiters.com/*",
+    "https://*.myworkdayjobs.com/*",
+    "https://*.recruitee.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CareerPilot Autofill & Auto-Track"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.greenhouse.io/*",
+        "https://*.lever.co/*",
+        "https://*.workable.com/*",
+        "https://*.ashbyhq.com/*",
+        "https://*.smartrecruiters.com/*",
+        "https://*.myworkdayjobs.com/*",
+        "https://*.recruitee.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

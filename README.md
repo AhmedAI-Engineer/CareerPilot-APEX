@@ -23,3 +23,8 @@ Commercial-grade, multi-tenant AI Career SaaS platform unifying **Jobscan + Teal
 1. Open the `careerpilot` folder in your terminal or VS Code.
 2. Run **`setup.bat`** once to install the Python virtual environment and React dependencies.
 3. Run **`start.bat`** to launch both the FastAPI Backend (`http://127.0.0.1:8000`) and React Vite UI (`http://localhost:5173`).
+## Quick Access (Local Run)
+After running `start.bat`, click to open:
+- **Web Interface:** [Open CareerPilot UI](http://localhost:5173)
+- **API Documentation (Swagger):** [Open FastAPI Docs](http://127.0.0.1:8000/docs)
+- 

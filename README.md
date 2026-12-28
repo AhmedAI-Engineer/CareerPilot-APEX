@@ -2,7 +2,7 @@
 
 **Live demo:** [careerpilot-apex.vercel.app](https://careerpilot-apex.vercel.app) · [Portfolio](https://ahmedai-engineer.github.io/)
 
-> The live site is the frontend, hosted on Vercel. Features that call the FastAPI backend need the full stack, which you can run locally with Docker (see below).
+> The live demo runs the frontend and the FastAPI backend on Vercel. Demo data is stored in temporary storage and can reset, so use the Docker setup below for persistent data.
 
 Commercial-grade, multi-tenant AI Career SaaS platform unifying **Jobscan + Teal + Rezi + Simplify + Careerflow + Jobright.ai** into one cohesive operating system.
 
